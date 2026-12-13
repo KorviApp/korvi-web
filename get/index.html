@@ -4,9 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Get Korvi — install on iPhone or Android</title>
-<meta name="description" content="Install the Korvi alpha. Pick your device below for step-by-step instructions.">
+<meta name="description" content="Get Korvi, free on the App Store and Google Play.">
+<!-- Safari on iPhone shows Korvi's App Store banner (Open or Get). -->
+  <meta name="apple-itunes-app" content="app-id=6788116102">
 <link rel="canonical" href="https://korvi.eu/get/">
-<!-- This page is for alpha testers only, not a marketing surface — keep it
+<!-- A store chooser for links we send (korvi.eu/get/ picks the right store
+     for the phone). It was the alpha testers' install page until the store
+     launch. Not a marketing surface — keep it
      out of search results so it doesn't compete with the real homepage. -->
 <meta name="robots" content="noindex, nofollow">
 
@@ -14,14 +18,14 @@
 <meta property="og:site_name" content="Korvi">
 <meta property="og:url" content="https://korvi.eu/get/">
 <meta property="og:title" content="Get Korvi — install on iPhone or Android">
-<meta property="og:description" content="Install the Korvi alpha. Pick your device for step-by-step instructions.">
+<meta property="og:description" content="Get Korvi, free on the App Store and Google Play.">
 <meta property="og:image" content="https://korvi.eu/og-default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Get Korvi — install on iPhone or Android">
-<meta name="twitter:description" content="Install the Korvi alpha. Pick your device for step-by-step instructions.">
+<meta name="twitter:description" content="Get Korvi, free on the App Store and Google Play.">
 <meta name="twitter:image" content="https://korvi.eu/og-default.png">
 
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -163,6 +167,16 @@
     color: var(--ink-faint);
   }
   footer a { color: var(--ink-soft); }
+/* Official store badges (Apple Marketing Tools, Google Play badges page):
+   unaltered files, shown at the same visible height. Google's PNG carries
+   its own transparent margin (40 of its 250 px each side), which the
+   negative margin cancels so the two badges line up. Apple asks for
+   Apple's logo only inside its badge, so no hand-made store buttons. */
+.store-badges { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+.store-badge { display: inline-flex; border-radius: 8px; }
+.store-badge img { display: block; height: 48px; width: auto; }
+.store-badge-play img { height: 70px; margin: -11px; }
+.store-badge:focus-visible { outline: 2px solid var(--green); outline-offset: 4px; }
 </style>
 </head>
 <body>
@@ -177,7 +191,7 @@
   </a>
 
   <h1>Get Korvi</h1>
-  <p class="sub">Pick your device below to install the alpha.</p>
+  <p class="sub">Korvi is free on iPhone and Android. Pick your device below.</p>
 
   <div id="inAppWarning" class="warning">
     You're browsing inside another app, which sometimes blocks App&nbsp;Store /
@@ -188,8 +202,7 @@
 
   <div class="toggle" role="tablist" aria-label="Choose your device">
     <button type="button" id="tabIos" role="tab" aria-selected="false">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.53 4.09l.001-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
-      iPhone / iPad
+      iPhone
     </button>
     <button type="button" id="tabAndroid" role="tab" aria-selected="false">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85a.622.622 0 00-.83.22l-1.88 3.24a11.463 11.463 0 00-9.94 0L4.65 5.67a.622.622 0 00-.83-.22c-.31.16-.42.54-.26.85L5.4 9.48C2.5 11.31.6 14.53.6 18.2h22.8c0-3.67-1.9-6.89-4.8-8.72zM7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z"/></svg>
@@ -202,31 +215,17 @@
     <div class="step">
       <div class="step-num">1</div>
       <div class="step-body">
-        <h3>Install TestFlight</h3>
-        <p>TestFlight is Apple's own app for trying out betas — it's how you'll get the Korvi app before it's on the public App Store.</p>
-        <a class="btn btn-primary btn-small" href="https://apps.apple.com/app/testflight/id899247664">Get TestFlight</a>
+        <h3>Get Korvi from the App Store</h3>
+        <p>Tap the badge, then tap <strong>Get</strong>. Korvi works on iPhone.</p>
+        <a class="store-badge" href="https://apps.apple.com/ee/app/id6788116102"><img src="/badges/app-store-badge.svg" width="144" height="48" alt="Download on the App Store"></a>
       </div>
     </div>
     <div class="step">
       <div class="step-num">2</div>
       <div class="step-body">
-        <h3>Open your invite email</h3>
-        <p>Check your email on your iPhone or iPad for a message from <strong>Korvi</strong> (via TestFlight). Tap the link inside it — it'll open in TestFlight automatically.</p>
-        <p>Don't see it? Check spam, or ask us to resend it.</p>
+        <h3>Sign in and join your household</h3>
+        <p>Open Korvi and sign in. If someone sent you an invite link, open it after installing and you'll join their household.</p>
       </div>
-    </div>
-    <div class="step">
-      <div class="step-num">3</div>
-      <div class="step-body">
-        <h3>Tap Install</h3>
-        <p>TestFlight will show a green <strong>Accept</strong> button, then <strong>Install</strong>. Once it's done, Korvi appears on your home screen just like any other app.</p>
-      </div>
-    </div>
-    <div class="note">
-      <strong>A couple of things to know:</strong> you'll need to already be signed
-      in with an Apple ID on your device (no extra account needed). Alpha versions
-      like this one expire after 90 days — if that happens, just ask us and
-      we'll send a fresh invite.
     </div>
   </div>
 
@@ -235,28 +234,22 @@
     <div class="step">
       <div class="step-num">1</div>
       <div class="step-body">
-        <h3>Join the alpha</h3>
-        <p>Tap below and then tap <strong>Become a tester</strong>. You'll need to be signed in with the Google account we've added — if this doesn't work, let us know and we'll add you.</p>
-        <a class="btn btn-primary btn-small" href="https://play.google.com/apps/testing/eu.korvi.app">Join the alpha</a>
+        <h3>Get Korvi from Google Play</h3>
+        <p>Tap the badge, then tap <strong>Install</strong>.</p>
+        <a class="store-badge store-badge-play" href="https://play.google.com/store/apps/details?id=eu.korvi.app"><img src="/badges/google-play-badge.png" width="182" height="70" alt="Get it on Google Play"></a>
       </div>
     </div>
     <div class="step">
       <div class="step-num">2</div>
       <div class="step-body">
-        <h3>Install from the Play Store</h3>
-        <p>Once you've joined, install Korvi like any other app.</p>
-        <a class="btn btn-primary btn-small" href="https://play.google.com/store/apps/details?id=eu.korvi.app">Install Korvi</a>
+        <h3>Sign in and join your household</h3>
+        <p>Open Korvi and sign in. If someone sent you an invite link, open it after installing and you'll join their household.</p>
       </div>
-    </div>
-    <div class="note">
-      <strong>Good to know:</strong> it can take a few minutes after joining
-      the alpha before the Play Store lets you install — if the button says
-      the app isn't available yet, wait a moment and try again.
     </div>
   </div>
 
   <footer>
-    Questions? Email <a href="mailto:team@korvi.eu">team@korvi.eu</a> ·
+    Questions? Email <a href="mailto:hello@korvi.eu">hello@korvi.eu</a> ·
     <a href="/">Back to korvi.eu</a>
   </footer>
 </div>
