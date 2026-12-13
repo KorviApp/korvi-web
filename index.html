@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Korvi: meal planning and shopping for the whole household</title>
-  <meta name="description" content="One shared meal plan and shopping list for your whole household. Plan the week together, fill empty days in a tap, shop without doubling back.">
+  <meta name="description" content="Pick the dinners for your next shop and Korvi makes one shopping list for the whole household, then shows what's for tonight. Free on iPhone and Android.">
   <link rel="canonical" href="https://korvi.eu/">
 
   <!-- Open Graph / Twitter. Without these, shared korvi.eu links render as
@@ -13,7 +13,7 @@
   <meta property="og:site_name" content="Korvi">
   <meta property="og:url" content="https://korvi.eu/">
   <meta property="og:title" content="Korvi: the household meal planner">
-  <meta property="og:description" content="One shared meal plan and one shared shopping list for your whole household. Plan the week, fill empty days in a tap, and shop the same list together.">
+  <meta property="og:description" content="Pick the dinners for your next shop and Korvi makes one shopping list for the whole household, then shows what's for tonight. Free on iPhone and Android.">
   <meta property="og:image" content="https://korvi.eu/og-default.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -21,7 +21,7 @@
   <meta property="og:locale" content="en_GB">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Korvi: the household meal planner">
-  <meta name="twitter:description" content="One shared meal plan and one shared shopping list for your whole household. Plan the week, fill empty days in a tap, and shop the same list together.">
+  <meta name="twitter:description" content="Pick the dinners for your next shop and Korvi makes one shopping list for the whole household, then shows what's for tonight. Free on iPhone and Android.">
   <meta name="twitter:image" content="https://korvi.eu/og-default.png">
 
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -37,9 +37,13 @@
     "@type": "SoftwareApplication",
     "name": "Korvi",
     "url": "https://korvi.eu/",
-    "description": "One shared meal plan and one shared shopping list for your whole household. Plan the week, fill empty days in a tap, and shop the same list together.",
+    "description": "Pick the dinners for your next shop and Korvi makes one shopping list for the whole household, then shows what's for tonight. Free on iPhone and Android.",
     "applicationCategory": "LifestyleApplication",
     "operatingSystem": "iOS, Android",
+    "downloadUrl": [
+      "https://apps.apple.com/ee/app/id6788116102",
+      "https://play.google.com/store/apps/details?id=eu.korvi.app"
+    ],
     "inLanguage": ["en", "et"],
     "image": "https://korvi.eu/og-default.png",
     "offers": {
@@ -203,6 +207,7 @@
       max-width: 480px;
     }
     .hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; }
+    .hero .hero-note { margin: 16px 0 0; font-size: 14px; color: var(--ink-soft); }
 
     .hero-visual {
       display: flex;
@@ -641,7 +646,7 @@
     }
     /* Sits under the roadmap items, not above them, so the "not built yet"
        framing is the last thing read in this section. */
-    .roadmap-note {
+    .coming-soon .roadmap-note {
       max-width: 620px;
       margin: 40px auto 0;
       text-align: center;
@@ -827,7 +832,7 @@
     <div class="nav-links" id="nav-links">
       <a href="#features">Why Korvi</a>
       <a href="#how-it-works">How it works</a>
-      <a href="mailto:earlyaccess@korvi.eu?subject=Korvi%3A%20Early%20Access%20Request" class="btn btn-primary btn-small">Get early access</a>
+      <a href="#get" class="btn btn-primary btn-small">Get Korvi</a>
     </div>
   </div>
 </nav>
@@ -840,17 +845,18 @@
     <div class="hero-content">
       <div class="hero-badge"><span aria-hidden="true">🇪🇪</span> Made in Estonia</div>
       <h1>Share the load,<br>and get back to<br><span class="accent">cooking at home.</span></h1>
-      <p>Korvi puts your household's meals, shopping and cooking in one shared place, so planning dinner stops being one person's job.</p>
+      <p>Pick the dinners your household wants, and Korvi turns them into one shared shopping list. Once the food is home, Korvi answers the everyday question: what's for tonight?</p>
       <div class="hero-buttons">
-        <a href="mailto:earlyaccess@korvi.eu?subject=Korvi%3A%20Early%20Access%20Request" class="btn btn-primary">Get early access</a>
-        <a href="#how-it-works" class="btn btn-secondary">See how it works</a>
+        <a href="https://apps.apple.com/ee/app/id6788116102" class="btn btn-primary"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.53 4.09l.001-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=eu.korvi.app" class="btn btn-primary"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85a.622.622 0 00-.83.22l-1.88 3.24a11.463 11.463 0 00-9.94 0L4.65 5.67a.622.622 0 00-.83-.22c-.31.16-.42.54-.26.85L5.4 9.48C2.5 11.31.6 14.53.6 18.2h22.8c0-3.67-1.9-6.89-4.8-8.72zM7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z"/></svg>Google Play</a>
       </div>
+      <p class="hero-note">Free on iPhone and Android.</p>
     </div>
     <div class="hero-visual">
       <div class="phone-mockup">
         <div class="phone-notch"></div>
         <img src="/screenshots/home.png" width="540" height="1200" fetchpriority="high" decoding="async"
-             alt="Korvi's home screen showing tonight's meal and the household's week at a glance"
+             alt="Korvi's Home screen with tonight's dinner"
              style="width:100%;height:100%;object-fit:cover;object-position:top;">
       </div>
       <div class="phone-float float-family">
@@ -898,8 +904,8 @@
     <div>
       <div class="section-label">Households</div>
       <h2 class="section-title">Share the load</h2>
-      <p class="section-subtitle">In most homes, one person quietly carries the planning, the listing and the remembering. Korvi puts that work where everyone can see it, on one shared plan and one shared list. Helping isn't "tell me what to buy" any more; it's just opening the app.</p>
-      <a href="#cta" class="btn btn-primary" style="margin-top: 24px;">Get early access</a>
+      <p class="section-subtitle">In most homes, one person quietly carries the planning, the listing and the remembering. Korvi puts that work where everyone can see it: invite the people you live with, and everyone sees the same meals and the same list. Add the people you cook for too, children and people without the app included. Helping isn't "tell me what to buy" any more; it's just opening the app.</p>
+      <a href="#get" class="btn btn-primary" style="margin-top: 24px;">Get Korvi</a>
     </div>
     <div class="showcase-visual">
       <div class="showcase-phone">
@@ -912,21 +918,22 @@
   </div>
 </section>
 
-<!-- PILLAR 2 — ONE-BUTTON WEEK AUTO-FILL -->
+<!-- PILLAR 2 — PICK DINNERS FOR THE NEXT SHOP (meals, not days: the
+     week plan and its dice button are gone from the app, ADR-024) -->
 <section class="showcase showcase-alt">
   <div class="container">
     <div class="showcase-visual">
       <div class="showcase-phone">
         <div class="showcase-phone-notch"></div>
-        <img src="/screenshots/week-plan.png" width="540" height="1200" loading="lazy" decoding="async"
-             alt="A week plan with two empty days, ready for Korvi's dice button to fill"
+        <img src="/screenshots/choose-meals.png" width="540" height="1200" loading="lazy" decoding="async"
+             alt="Choosing dinners in Korvi, filtered to budget-friendly recipes"
              style="width:100%;height:100%;object-fit:cover;object-position:top;">
       </div>
     </div>
     <div>
-      <div class="section-label">Auto-fill</div>
-      <h2 class="section-title">Can't face deciding?<br>Roll the dice.</h2>
-      <p class="section-subtitle">One tap fills your empty days with recipes drawn from a pool you control: favourites, your try-later list, your own recipes, or the whole catalogue, filtered against your allergen profile. It's a starting point rather than a lock-in, so swap anything you don't fancy.</p>
+      <div class="section-label">Meals</div>
+      <h2 class="section-title">Pick the dinners,<br>not the days</h2>
+      <p class="section-subtitle">Choose dinners for your next shop from Korvi's recipes, your Regulars or recipes of your own. Can't face deciding? Tap Pick for me. There's no week to fill in: plan a meal for a day only when you want to. Say which foods each person avoids, and recipes with them are marked and left out of Pick for me.</p>
     </div>
   </div>
 </section>
@@ -936,8 +943,8 @@
   <div class="container">
     <div>
       <div class="section-label">Recipes</div>
-      <h2 class="section-title">Fork a recipe,<br>make it yours</h2>
-      <p class="section-subtitle">Every recipe in Korvi can be forked, like software. Prefer your carbonara with pecorino, or a different cheese entirely? Fork it, tweak it, save your version, and the original stays put. Add your own by hand, from pasted text, or from a link.</p>
+      <h2 class="section-title">Make any recipe<br>your own</h2>
+      <p class="section-subtitle">Prefer your carbonara with pecorino, or a different cheese entirely? Make a copy for your household, change what you like, and the original stays as it is. Write your own recipes or bring one in from a recipe website, and keep them to yourself, share them with your household, or with everyone once Korvi has checked them.</p>
     </div>
     <div class="showcase-visual">
       <div class="showcase-phone">
@@ -968,8 +975,8 @@
     <div>
       <div class="section-label">Shopping</div>
       <h2 class="section-title">One list for<br>the whole shop</h2>
-      <p class="section-subtitle">Korvi builds the list from your week's meals, then lets you add the rest: weekly staples, household essentials, one-off extras. It covers the whole shop, not just the recipes. Tick something off and it's gone from their list too, before they reach the aisle.</p>
-      <a href="#cta" class="btn btn-primary" style="margin-top: 24px;">Get early access</a>
+      <p class="section-subtitle">Everything your meals need goes on one list, along with the things you keep in and anything for around the house. Tick something off and it's gone from their list too, before they reach the aisle. In Estonia the list is your basket at your usual supermarket, with the packs to buy and what they cost.</p>
+      <a href="#get" class="btn btn-primary" style="margin-top: 24px;">Get Korvi</a>
     </div>
   </div>
 </section>
@@ -979,61 +986,59 @@
   <div class="container">
     <div class="section-label">How it works</div>
     <h2 class="section-title">From "what's for dinner?"<br>to done in three steps</h2>
-    <p class="section-subtitle">Plan once, cook all week.</p>
+    <p class="section-subtitle">Pick once, shop once, cook all week.</p>
     <div class="steps">
       <div class="step">
         <div class="step-connector"></div>
-        <h3>Plan the week</h3>
-        <p>Pick a meal for each day, or mark the days you're not cooking. Can't decide? Tap the dice and Korvi fills the empty days. Everyone in the household sees the plan the moment it changes.</p>
+        <h3>Pick the dinners</h3>
+        <p>Choose the dinners for your next shop, or tap Pick for me. Everyone in the household sees the same meals the moment they change.</p>
       </div>
       <div class="step">
         <div class="step-connector"></div>
         <h3>Shop the list</h3>
-        <p>Korvi turns the week into a shopping list, grouped in the order you walk your shop. Add your weekly staples and one-offs, then tick things off together, even from two trolleys at once.</p>
+        <p>Korvi turns your meals into one shopping list, grouped in the order you walk your shop. Add the rest of the shop, then tick things off together, even from two trolleys at once.</p>
       </div>
       <div class="step">
-        <h3>Cook your meal</h3>
-        <p>Cook mode walks you through one step at a time, with the ingredient quantities for that step and built-in timers. It works offline, flour-covered fingers and all.</p>
+        <h3>Cook tonight</h3>
+        <p>Home shows tonight's dinner and the meals you've bought that are ready to cook. Cook mode then takes you through one step at a time, with timers built in. Not cooking tonight? The meal stays ready for another night.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- COMING SOON -->
-<section class="coming-soon">
+<!-- WHERE KORVI WORKS — replaced the "Not built yet" roadmap (Dec 2026):
+     shop prices and the cheapest-shop view now exist in Estonia, so that
+     card had become untrue. Keep the per-country split honest: anything
+     priced is Estonia only until SUPPORTED_PRICING_COUNTRIES grows. -->
+<section class="coming-soon" id="where">
   <div class="container">
-    <div class="section-label">Where Korvi is headed</div>
-    <h2 class="section-title">We're just getting started</h2>
-    <!-- These two are NOT built. The badge and the closing line exist so the
-         section can never be mistaken for a list of current features: price
-         comparison in particular has no user-facing surface at all, and
-         claiming it is the fastest way to lose trust. Do not soften
-         "Not built yet" or move these into the pillars above. -->
+    <div class="section-label">Where Korvi works</div>
+    <h2 class="section-title">Across the eurozone and the UK</h2>
     <div class="roadmap">
       <div class="roadmap-item">
-        <div class="roadmap-badge">Not built yet</div>
-        <h3>A balanced week</h3>
-        <p>Seeing at a glance how balanced your week's dinners look, and filling a gap when something's missing.</p>
+        <div class="roadmap-badge">Free</div>
+        <h3>Everywhere Korvi is available</h3>
+        <p>Recipes, Pick for me, one shared shopping list, cook mode and your household. Each recipe shows a rough cost guide, from &euro; to &euro;&euro;&euro;.</p>
       </div>
       <div class="roadmap-item">
-        <div class="roadmap-badge">Not built yet</div>
-        <h3>The lowest-cost basket</h3>
-        <p>Finding the cheapest way to buy your week's shopping across the shops near you.</p>
+        <div class="roadmap-badge">Estonia</div>
+        <h3>Priced at your shop</h3>
+        <p>Your list priced at Barbora, Rimi or Selver. Korvi Plus also fills your online basket, shows which shop is cheapest for your list and lets you switch shop any time.</p>
       </div>
     </div>
-    <p class="section-subtitle roadmap-note">Korvi is in alpha and improving every week; the changelog lives in the app. No dates and no promises: the app you can use today is the pitch.</p>
+    <p class="section-subtitle roadmap-note">Shop prices and Korvi Plus come to more countries next. Korvi gets better every week; what's new is in the app.</p>
   </div>
 </section>
 
 <!-- CTA -->
-<section class="cta" id="cta">
+<section class="cta" id="get">
   <div class="container">
     <div class="section-label">Get started</div>
-    <h2 class="section-title">Get in early</h2>
-    <p class="section-subtitle">Korvi is in closed alpha, free to use, and shaped by the people using it. Email us and we'll get your whole household in.</p>
+    <h2 class="section-title">Get Korvi</h2>
+    <p class="section-subtitle">Free on iPhone and Android. Download it, then invite the rest of your household from the app.</p>
     <div class="cta-buttons">
-      <a href="mailto:earlyaccess@korvi.eu?subject=Korvi%3A%20Early%20Access%20Request" class="btn btn-primary">Get early access</a>
-      <a href="#features" class="btn btn-secondary">See what Korvi does</a>
+      <a href="https://apps.apple.com/ee/app/id6788116102" class="btn btn-primary"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.53 4.09l.001-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>App Store</a>
+      <a href="https://play.google.com/store/apps/details?id=eu.korvi.app" class="btn btn-primary"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85a.622.622 0 00-.83.22l-1.88 3.24a11.463 11.463 0 00-9.94 0L4.65 5.67a.622.622 0 00-.83-.22c-.31.16-.42.54-.26.85L5.4 9.48C2.5 11.31.6 14.53.6 18.2h22.8c0-3.67-1.9-6.89-4.8-8.72zM7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z"/></svg>Google Play</a>
     </div>
   </div>
 </section>
